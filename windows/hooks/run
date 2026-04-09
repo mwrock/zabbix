@@ -1,0 +1,29 @@
+# run hook: starts the Zabbix Agent Windows service and keeps it running
+# under the Habitat supervisor. If the service stops unexpectedly the hook
+# exits so the supervisor can attempt a restart.
+
+$serviceName = "Zabbix Agent"
+
+$svc = Get-Service -Name $serviceName -ErrorAction SilentlyContinue
+if ($null -eq $svc) {
+    Write-Error "Windows service '$serviceName' not found. Run the install hook first."
+    exit 1
+}
+
+if ($svc.Status -ne "Running") {
+    Write-Host "Starting $serviceName..."
+    Start-Service -Name $serviceName
+}
+
+Write-Host "$serviceName is running. Monitoring..."
+
+while ($true) {
+    Start-Sleep -Seconds 2
+
+    $svc = Get-Service -Name $serviceName -ErrorAction SilentlyContinue
+
+    if ($null -eq $svc -or $svc.Status -ne "Running") {
+        Write-Host "$(Get-Date -Format 'o') $serviceName is no longer running. Exiting."
+        exit 1
+    }
+}

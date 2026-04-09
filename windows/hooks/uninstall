@@ -1,0 +1,23 @@
+#Requires -RunAsAdministrator
+# uninstall hook: runs when the service is unloaded from the supervisor.
+# Stops the Windows service and removes the Zabbix Agent MSI.
+
+$ErrorActionPreference = "SilentlyContinue"
+
+$msiPath     = "{{pkg.path}}\zabbix_agent-{{pkg.version}}-windows-amd64-openssl.msi"
+$logPath     = "{{pkg.svc_var_path}}\msi_uninstall.log"
+$serviceName = "Zabbix Agent"
+
+Write-Host "Stopping $serviceName service..."
+Stop-Service -Name $serviceName -Force
+
+Write-Host "Uninstalling Zabbix Agent MSI..."
+$result = Start-Process -FilePath "msiexec.exe" `
+    -ArgumentList "/x", "`"$msiPath`"", "/qn", "/l*v", "`"$logPath`"" `
+    -Wait -PassThru -NoNewWindow
+
+if ($result.ExitCode -ne 0 -and $result.ExitCode -ne 1605) {
+    Write-Warning "MSI uninstall exited with code $($result.ExitCode). See $logPath for details."
+}
+
+Write-Host "Zabbix Agent uninstalled."

@@ -1,0 +1,85 @@
+# Zabbix Agent default configuration values.
+# Override these in your service's user.toml or via `hab config apply`.
+
+# Comma-separated list of IP addresses, optionally in CIDR notation, or DNS
+# names of Zabbix servers and Zabbix proxies allowed to connect to the agent.
+# Required for passive checks.
+server = "127.0.0.1"
+
+# Comma-separated list of IP:port pairs (or DNS names) of Zabbix servers and
+# proxies for active checks. If port is omitted, the default port is used.
+server_active = "127.0.0.1"
+
+# Unique hostname used to identify this agent on the Zabbix server.
+# If empty, the HostnameItem value is used to auto-detect the hostname.
+hostname = ""
+
+# System item used to auto-detect the hostname when hostname is empty.
+hostname_item = "system.hostname"
+
+# Optional host metadata string sent to the server during auto-registration.
+host_metadata = ""
+
+# Port the agent listens on for passive checks.
+listen_port = 10050
+
+# IP address(es) the agent binds to for passive checks.
+# An empty string means the agent listens on all available interfaces.
+listen_ip = "0.0.0.0"
+
+# Number of pre-forked instances of passive check workers.
+# Set to 0 to disable passive checks.
+start_agents = 3
+
+# Log verbosity level: 0=empty, 1=critical, 2=error, 3=warning, 4=debug, 5=trace.
+debug_level = 3
+
+# How often the agent refreshes the list of active checks from the server (seconds).
+refresh_active_checks = 20
+
+# Maximum number of seconds before flushing buffered unsent data.
+buffer_send = 5
+
+# Maximum number of values the agent will buffer before sending to the server.
+buffer_size = 100
+
+# Maximum lines per second the agent reads from log and logrt monitoring items.
+max_lines_per_second = 20
+
+# Timeout for agent checks in seconds (1-30).
+timeout = 3
+
+# Allow the agent to run as root. Recommended to leave as 0 (disabled).
+allow_root = 0
+
+# Drop privileges to this user if the agent is started as root.
+# Only effective when allow_root = 0.
+user = "hab"
+
+# Allow execution of user-defined commands via UserParameter items.
+# 0 = safe characters only, 1 = any characters (use with caution).
+unsafe_user_parameters = 0
+
+# TLS settings.
+[tls]
+# Encryption type for outgoing connections: unencrypted, psk, cert.
+connect = ""
+
+# Comma-separated list of accepted encryption types for incoming connections:
+# unencrypted, psk, cert.
+accept = ""
+
+# Full path to a CA certificate file for TLS peer verification.
+ca_file = ""
+
+# Full path to the agent certificate file.
+cert_file = ""
+
+# Full path to the agent private key file.
+key_file = ""
+
+# Unique PSK identity string (required when using PSK encryption).
+psk_identity = ""
+
+# Full path to the file containing the PSK secret.
+psk_file = ""

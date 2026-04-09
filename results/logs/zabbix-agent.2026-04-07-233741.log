@@ -1,0 +1,180 @@
+Script started on 2026-04-07 23:37:41+00:00 [COMMAND=" env -i 'HAB_REFRESH_CHANNEL=base' 'HAB_STUDIO_HOST_ARCH=x86_64-linux' 'HAB_BINLINK_DIR=/hab/bin' 'STUDIO_TYPE=default' 'PWD=/src' 'HOME=/root' 'HAB_SSL_CERT_FILE=/hab/pkgs/core/cacerts/2025.05.20/20250627134554/ssl/certs/cacert.pem' 'LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:' 'HAB_AUTH_TOKEN=_Qk9YLTEKYmxkci0yMDE3MDkyNzAyMzcxNApibGRyLTIwMTcwOTI3MDIzNzE0CmFWaWJvcWhqM25HNHA0V01oN2hkN0Q1REUwbFJrWkdHClV0TC9uODVEUlFJRjFMaUo1L2M1Y3lucVJsUXJuZUg3N093TGM4YmcyZSt5QzBVUg==' 'HAB_ORIGIN=mwrock' 'HAB_INTERNAL_BLDR_CHANNEL=staging' 'TERMINFO=/hab/pkgs/core/ncurses/6.5/20250627132126/share/terminfo' 'TERM=xterm-256color' 'SHLVL=1' 'SSL_CERT_FILE=/hab/pkgs/core/cacerts/2025.05.20/20250627134554/ssl/certs/cacert.pem' 'HAB_LICENSE=accept-no-persist' 'LC_ALL=POSIX' 'PATH=/hab/bin:/hab/pkgs/chef/hab-plan-build/2.0.488/20260330221234/bin:/hab/pkgs/core/diffutils/3.11/20250627132517/bin:/hab/pkgs/core/less/668/20250627132747/bin:/hab/pkgs/core/make/4.4.1/20250627135129/bin:/hab/pkgs/core/mg/20250523/20250627145658/bin:/hab/pkgs/core/util-linux/2.40.4/20250923050633/bin:/hab/pkgs/core/vim/9.1.1166/20250627145749/bin:/hab/pkgs/core/ncurses/6.5/20250627132126/bin:/hab/pkgs/chef/hab/2.0.488/20260330215356/bin:/hab/pkgs/core/bash/5.2.37/20250627134440/bin:/hab/pkgs/core/binutils/2.44/20250627124152/bin:/hab/pkgs/core/findutils/4.10.0/20250627134744/bin:/hab/pkgs/core/toml-cli/0.2.3/20250627141421/bin:/hab/pkgs/core/sed/4.9/20250627130630/bin:/hab/pkgs/core/tar/1.35/20250627142101/bin:/hab/pkgs/core/unzip/6.0/20250627142239/bin:/hab/pkgs/core/wget/1.25.0/20260306110301/bin:/hab/pkgs/core/gzip/1.14/20250627132844/bin:/hab/pkgs/core/lzip/1.25/20250627141548/bin:/hab/pkgs/core/lzop/1.04/20250627141738/bin:/hab/pkgs/core/zstd/1.5.7/20250627141943/bin:/hab/pkgs/core/coreutils/9.7/20250627130325/bin:/hab/pkgs/core/libcap/2.73/20250627125951/bin:/hab/pkgs/core/grep/3.11/20250627131418/bin:/hab/pkgs/core/openssl/3.5.5/20260306064116/bin:/hab/pkgs/core/pcre2/10.42/20250627131144/bin:/hab/pkgs/core/libpsl/0.21.1/20250627144200/bin:/hab/pkgs/core/libidn2/2.3.3/20250627144040/bin:/hab/pkgs/core/libpcre2/10.42/20250627132650/bin:/hab/pkgs/core/file/5.46/20250627134638/bin:/hab/pkgs/core/sqlite/3.50.4/20250923050517/bin:/hab/pkgs/core/bzip2/1.0.8/20250627130744/bin:/hab/pkgs/core/xz/5.8.1/20250627132952/bin:/hab/pkgs/core/acl/2.3.2/20250627125852/bin:/hab/pkgs/core/gawk/5.3.1/20250627133855/bin:/hab/pkgs/core/attr/2.5.2/20250627125759/bin:/hab/pkgs/core/glibc/2.41/20250627111239/bin:/hab/bin' 'OLDPWD=/' '_=/hab/pkgs/core/coreutils/9.7/20250627130325/bin/env'  /hab/bin/build ." <not executed on terminal>]
+   [1;36m: [1;37mLoading /src/plan.sh[0m
+   [1;36mzabbix-agent: [1;37mPlan loaded[0m
+   [1;36mzabbix-agent: [1;37mValidating plan metadata[0m
+   [1;36mzabbix-agent: [1;37mUsing HAB_BIN=/hab/pkgs/chef/hab/2.0.488/20260330215356/bin/hab for installs, signing, and hashing[0m
+   [1;36mzabbix-agent: [1;37mhab-plan-build setup[0m
+   [1;36mzabbix-agent: [1;37mWriting pre_build file[0m
+   [1;36mzabbix-agent: [1;37mResolving build dependencies[0m
+[0m[0m[1m[33m» Installing core/gcc[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/gcc in the 'base' channel
+[0m[0m[1m[32m☛ Verifying[0m core/gcc/14.3.0/20250627124540
+[0m[0m[1m[32m→ Using[0m core/binutils/2.44/20250627124152
+[0m[0m[1m[32m☛ Verifying[0m core/iana-etc/20250123/20250627111917
+[0m[0m[1m[32m☛ Verifying[0m core/gcc-base/14.3.0/20250627114133
+[0m[0m[1m[32m☛ Verifying[0m core/tzdata/2025b/20250627123214
+[0m[0m[1m[32m→ Using[0m core/gcc-libs/14.3.0/20250627123122
+[0m[0m[1m[32m→ Using[0m core/hab-ld-wrapper/1.0.0/20250627073034
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m☛ Verifying[0m core/hab-cc-wrapper/1.0.0/20250627080436
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[32m✓ Installed[0m core/hab-cc-wrapper/1.0.0/20250627080436
+[0m[0m[1m[32m✓ Installed[0m core/tzdata/2025b/20250627123214
+[0m[0m[1m[32m✓ Installed[0m core/gcc-base/14.3.0/20250627114133
+[0m[0m[1m[32m✓ Installed[0m core/iana-etc/20250123/20250627111917
+[0m[0m[1m[32m✓ Installed[0m core/gcc/14.3.0/20250627124540
+[0m[0m[1m[35m★ Install of core/gcc/14.3.0/20250627124540 complete with 5 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved build dependency 'core/gcc' to core/gcc/14.3.0/20250627124540[0m
+[0m[0m[1m[33m» Installing core/make[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/make in the 'base' channel
+[0m[0m[1m[32m→ Using[0m core/make/4.4.1/20250627135129
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[35m★ Install of core/make/4.4.1/20250627135129 complete with 0 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved build dependency 'core/make' to core/make/4.4.1/20250627135129[0m
+[0m[0m[1m[33m» Installing core/autoconf[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/autoconf in the 'base' channel
+[0m[0m[1m[32m☛ Verifying[0m core/autoconf/2.72/20250627145039
+[0m[0m[1m[32m☛ Verifying[0m core/m4/1.4.19/20250627131536
+[0m[0m[1m[32m☛ Verifying[0m core/perl/5.40.1/20250627135331
+[0m[0m[1m[32m→ Using[0m core/zlib/1.3.1/20250627124618
+[0m[0m[1m[32m→ Using[0m core/bzip2/1.0.8/20250627130744
+[0m[0m[1m[32m☛ Verifying[0m core/gdbm/1.24/20250627135031
+[0m[0m[1m[32m→ Using[0m core/coreutils/9.7/20250627130325
+[0m[0m[1m[32m→ Using[0m core/less/668/20250627132747
+[0m[0m[1m[32m→ Using[0m core/readline/8.2.13/20250627132406
+[0m[0m[1m[32m→ Using[0m core/acl/2.3.2/20250627125852
+[0m[0m[1m[32m→ Using[0m core/libcap/2.73/20250627125951
+[0m[0m[1m[32m→ Using[0m core/attr/2.5.2/20250627125759
+[0m[0m[1m[32m→ Using[0m core/ncurses/6.5/20250627132126
+[0m[0m[1m[32m→ Using[0m core/libpcre2/10.42/20250627132650
+[0m[0m[1m[32m→ Using[0m core/gcc-libs/14.3.0/20250627123122
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[32m✓ Installed[0m core/gdbm/1.24/20250627135031
+[0m[0m[1m[32m✓ Installed[0m core/perl/5.40.1/20250627135331
+[0m[0m[1m[32m✓ Installed[0m core/m4/1.4.19/20250627131536
+[0m[0m[1m[32m✓ Installed[0m core/autoconf/2.72/20250627145039
+[0m[0m[1m[35m★ Install of core/autoconf/2.72/20250627145039 complete with 4 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved build dependency 'core/autoconf' to core/autoconf/2.72/20250627145039[0m
+[0m[0m[1m[33m» Installing core/automake[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/automake in the 'base' channel
+[0m[0m[1m[32m☛ Verifying[0m core/automake/1.17/20250627145137
+[0m[0m[1m[32m→ Using[0m core/autoconf/2.72/20250627145039
+[0m[0m[1m[32m→ Using[0m core/m4/1.4.19/20250627131536
+[0m[0m[1m[32m→ Using[0m core/perl/5.40.1/20250627135331
+[0m[0m[1m[32m→ Using[0m core/zlib/1.3.1/20250627124618
+[0m[0m[1m[32m→ Using[0m core/bzip2/1.0.8/20250627130744
+[0m[0m[1m[32m→ Using[0m core/gdbm/1.24/20250627135031
+[0m[0m[1m[32m→ Using[0m core/coreutils/9.7/20250627130325
+[0m[0m[1m[32m→ Using[0m core/less/668/20250627132747
+[0m[0m[1m[32m→ Using[0m core/readline/8.2.13/20250627132406
+[0m[0m[1m[32m→ Using[0m core/acl/2.3.2/20250627125852
+[0m[0m[1m[32m→ Using[0m core/libcap/2.73/20250627125951
+[0m[0m[1m[32m→ Using[0m core/attr/2.5.2/20250627125759
+[0m[0m[1m[32m→ Using[0m core/ncurses/6.5/20250627132126
+[0m[0m[1m[32m→ Using[0m core/libpcre2/10.42/20250627132650
+[0m[0m[1m[32m→ Using[0m core/gcc-libs/14.3.0/20250627123122
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[32m✓ Installed[0m core/automake/1.17/20250627145137
+[0m[0m[1m[35m★ Install of core/automake/1.17/20250627145137 complete with 1 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved build dependency 'core/automake' to core/automake/1.17/20250627145137[0m
+[0m[0m[1m[33m» Installing core/libtool[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/libtool in the 'base' channel
+[0m[0m[1m[32m☛ Verifying[0m core/libtool/2.5.4/20250627144942
+[0m[0m[1m[32m→ Using[0m core/binutils/2.44/20250627124152
+[0m[0m[1m[32m→ Using[0m core/coreutils/9.7/20250627130325
+[0m[0m[1m[32m→ Using[0m core/grep/3.11/20250627131418
+[0m[0m[1m[32m→ Using[0m core/m4/1.4.19/20250627131536
+[0m[0m[1m[32m→ Using[0m core/sed/4.9/20250627130630
+[0m[0m[1m[32m→ Using[0m core/gcc-libs/14.3.0/20250627123122
+[0m[0m[1m[32m→ Using[0m core/hab-ld-wrapper/1.0.0/20250627073034
+[0m[0m[1m[32m→ Using[0m core/libcap/2.73/20250627125951
+[0m[0m[1m[32m→ Using[0m core/pcre2/10.42/20250627131144
+[0m[0m[1m[32m→ Using[0m core/bzip2/1.0.8/20250627130744
+[0m[0m[1m[32m→ Using[0m core/zlib/1.3.1/20250627124618
+[0m[0m[1m[32m→ Using[0m core/acl/2.3.2/20250627125852
+[0m[0m[1m[32m→ Using[0m core/attr/2.5.2/20250627125759
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[32m✓ Installed[0m core/libtool/2.5.4/20250627144942
+[0m[0m[1m[35m★ Install of core/libtool/2.5.4/20250627144942 complete with 1 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved build dependency 'core/libtool' to core/libtool/2.5.4/20250627144942[0m
+[0m[0m[1m[33m» Installing core/pkg-config[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/pkg-config in the 'base' channel
+[0m[0m[1m[32m☛ Verifying[0m core/pkg-config/0.29.2/20250627131250
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[32m✓ Installed[0m core/pkg-config/0.29.2/20250627131250
+[0m[0m[1m[35m★ Install of core/pkg-config/0.29.2/20250627131250 complete with 1 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved build dependency 'core/pkg-config' to core/pkg-config/0.29.2/20250627131250[0m
+[0m[0m[1m[33m» Installing core/pcre2[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/pcre2 in the 'base' channel
+[0m[0m[1m[32m→ Using[0m core/pcre2/10.42/20250627131144
+[0m[0m[1m[32m→ Using[0m core/bzip2/1.0.8/20250627130744
+[0m[0m[1m[32m→ Using[0m core/zlib/1.3.1/20250627124618
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[35m★ Install of core/pcre2/10.42/20250627131144 complete with 0 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved build dependency 'core/pcre2' to core/pcre2/10.42/20250627131144[0m
+[0m[0m[1m[33m» Installing core/openssl[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/openssl in the 'base' channel
+[0m[0m[1m[32m→ Using[0m core/openssl/3.5.5/20260306064116
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/cacerts/2025.05.20/20250627134554
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[35m★ Install of core/openssl/3.5.5/20260306064116 complete with 0 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved build dependency 'core/openssl' to core/openssl/3.5.5/20260306064116[0m
+   [1;36mzabbix-agent: [1;37mResolving run dependencies[0m
+[0m[0m[1m[33m» Installing core/glibc[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/glibc in the 'base' channel
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[35m★ Install of core/glibc/2.41/20250627111239 complete with 0 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved dependency 'core/glibc' to core/glibc/2.41/20250627111239[0m
+[0m[0m[1m[33m» Installing core/pcre2[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/pcre2 in the 'base' channel
+[0m[0m[1m[32m→ Using[0m core/pcre2/10.42/20250627131144
+[0m[0m[1m[32m→ Using[0m core/bzip2/1.0.8/20250627130744
+[0m[0m[1m[32m→ Using[0m core/zlib/1.3.1/20250627124618
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[35m★ Install of core/pcre2/10.42/20250627131144 complete with 0 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved dependency 'core/pcre2' to core/pcre2/10.42/20250627131144[0m
+[0m[0m[1m[33m» Installing core/openssl[0m
+[0m[0m[1m[32m☁ Determining[0m latest version of core/openssl in the 'base' channel
+[0m[0m[1m[32m→ Using[0m core/openssl/3.5.5/20260306064116
+[0m[0m[1m[32m→ Using[0m core/glibc/2.41/20250627111239
+[0m[0m[1m[32m→ Using[0m core/cacerts/2025.05.20/20250627134554
+[0m[0m[1m[32m→ Using[0m core/linux-headers/5.19.8/20250627094906
+[0m[0m[1m[35m★ Install of core/openssl/3.5.5/20260306064116 complete with 0 new packages installed.[0m
+   [1;36mzabbix-agent: [1;37mResolved dependency 'core/openssl' to core/openssl/3.5.5/20260306064116[0m
+   [1;36mzabbix-agent: [1;37mSetting up environment[0m
+   [1;36mzabbix-agent: [1;37mPopulating runtime environment from dependencies[0m
+   [1;36mzabbix-agent: [1;37mPopulating buildtime environment from dependencies[0m
+   [1;36mzabbix-agent: [1;37mLayering runtime environment on top of system environment[0m
+   [1;36mzabbix-agent: [1;37mLayering buildtime environment on top of system environment[0m
+   [1;36mzabbix-agent: [1;37mSetting PATH=/hab/pkgs/mwrock/zabbix-agent/7.4.7/20260407233741/sbin:/hab/pkgs/core/make/4.4.1/20250627135129/bin:/hab/pkgs/core/autoconf/2.72/20250627145039/bin:/hab/pkgs/core/automake/1.17/20250627145137/bin:/hab/pkgs/core/libtool/2.5.4/20250627144942/bin:/hab/pkgs/core/pkg-config/0.29.2/20250627131250/bin:/hab/pkgs/core/pcre2/10.42/20250627131144/bin:/hab/pkgs/core/openssl/3.5.5/20260306064116/bin:/hab/pkgs/core/glibc/2.41/20250627111239/bin:/hab/pkgs/core/gcc-base/14.3.0/20250627114133/bin:/hab/pkgs/core/perl/5.40.1/20250627135331/bin:/hab/pkgs/core/gdbm/1.24/20250627135031/bin:/hab/pkgs/core/less/668/20250627132747/bin:/hab/pkgs/core/ncurses/6.5/20250627132126/bin:/hab/pkgs/core/libpcre2/10.42/20250627132650/bin:/hab/pkgs/core/binutils/2.44/20250627124152/bin:/hab/pkgs/core/coreutils/9.7/20250627130325/bin:/hab/pkgs/core/grep/3.11/20250627131418/bin:/hab/pkgs/core/m4/1.4.19/20250627131536/bin:/hab/pkgs/core/sed/4.9/20250627130630/bin:/hab/pkgs/core/libcap/2.73/20250627125951/bin:/hab/pkgs/core/acl/2.3.2/20250627125852/bin:/hab/pkgs/core/attr/2.5.2/20250627125759/bin:/hab/pkgs/core/bzip2/1.0.8/20250627130744/bin:/hab/pkgs/chef/hab-plan-build/2.0.488/20260330221234/bin:/hab/pkgs/chef/hab/2.0.488/20260330215356/bin:/hab/pkgs/core/bash/5.2.37/20250627134440/bin:/hab/pkgs/core/binutils/2.44/20250627124152/bin:/hab/pkgs/core/coreutils/9.7/20250627130325/bin:/hab/pkgs/core/file/5.46/20250627134638/bin:/hab/pkgs/core/findutils/4.10.0/20250627134744/bin:/hab/pkgs/core/gawk/5.3.1/20250627133855/bin:/hab/pkgs/core/grep/3.11/20250627131418/bin:/hab/pkgs/core/gzip/1.14/20250627132844/bin:/hab/pkgs/core/toml-cli/0.2.3/20250627141421/bin:/hab/pkgs/core/sed/4.9/20250627130630/bin:/hab/pkgs/core/tar/1.35/20250627142101/bin:/hab/pkgs/core/unzip/6.0/20250627142239/bin:/hab/pkgs/core/wget/1.25.0/20260306110301/bin:/hab/pkgs/core/xz/5.8.1/20250627132952/bin:/hab/pkgs/core/lzip/1.25/20250627141548/bin:/hab/pkgs/core/lzop/1.04/20250627141738/bin:/hab/pkgs/core/zstd/1.5.7/20250627141943/bin:/hab/pkgs/core/diffutils/3.11/20250627132517/bin:/hab/pkgs/core/acl/2.3.2/20250627125852/bin:/hab/pkgs/core/libcap/2.73/20250627125951/bin:/hab/pkgs/core/attr/2.5.2/20250627125759/bin:/hab/pkgs/core/less/668/20250627132747/bin:/hab/pkgs/core/ncurses/6.5/20250627132126/bin:/hab/pkgs/core/libpcre2/10.42/20250627132650/bin:/hab/pkgs/core/openssl/3.5.5/20260306064116/bin:/hab/pkgs/core/pcre2/10.42/20250627131144/bin:/hab/pkgs/core/libpsl/0.21.1/20250627144200/bin:/hab/pkgs/core/bzip2/1.0.8/20250627130744/bin:/hab/pkgs/core/libidn2/2.3.3/20250627144040/bin:/hab/pkgs/core/glibc/2.41/20250627111239/bin:/hab/bin:/hab/pkgs/chef/hab-plan-build/2.0.488/20260330221234/bin:/hab/pkgs/core/diffutils/3.11/20250627132517/bin:/hab/pkgs/core/less/668/20250627132747/bin:/hab/pkgs/core/make/4.4.1/20250627135129/bin:/hab/pkgs/core/mg/20250523/20250627145658/bin:/hab/pkgs/core/util-linux/2.40.4/20250923050633/bin:/hab/pkgs/core/vim/9.1.1166/20250627145749/bin:/hab/pkgs/core/ncurses/6.5/20250627132126/bin:/hab/pkgs/chef/hab/2.0.488/20260330215356/bin:/hab/pkgs/core/bash/5.2.37/20250627134440/bin:/hab/pkgs/core/binutils/2.44/20250627124152/bin:/hab/pkgs/core/findutils/4.10.0/20250627134744/bin:/hab/pkgs/core/toml-cli/0.2.3/20250627141421/bin:/hab/pkgs/core/sed/4.9/20250627130630/bin:/hab/pkgs/core/tar/1.35/20250627142101/bin:/hab/pkgs/core/unzip/6.0/20250627142239/bin:/hab/pkgs/core/wget/1.25.0/20260306110301/bin:/hab/pkgs/core/gzip/1.14/20250627132844/bin:/hab/pkgs/core/lzip/1.25/20250627141548/bin:/hab/pkgs/core/lzop/1.04/20250627141738/bin:/hab/pkgs/core/zstd/1.5.7/20250627141943/bin:/hab/pkgs/core/coreutils/9.7/20250627130325/bin:/hab/pkgs/core/libcap/2.73/20250627125951/bin:/hab/pkgs/core/grep/3.11/20250627131418/bin:/hab/pkgs/core/openssl/3.5.5/20260306064116/bin:/hab/pkgs/core/pcre2/10.42/20250627131144/bin:/hab/pkgs/core/libpsl/0.21.1/20250627144200/bin:/hab/pkgs/core/libidn2/2.3.3/20250627144040/bin:/hab/pkgs/core/libpcre2/10.42/20250627132650/bin:/hab/pkgs/core/file/5.46/20250627134638/bin:/hab/pkgs/core/sqlite/3.50.4/20250923050517/bin:/hab/pkgs/core/bzip2/1.0.8/20250627130744/bin:/hab/pkgs/core/xz/5.8.1/20250627132952/bin:/hab/pkgs/core/acl/2.3.2/20250627125852/bin:/hab/pkgs/core/gawk/5.3.1/20250627133855/bin:/hab/pkgs/core/attr/2.5.2/20250627125759/bin:/hab/pkgs/core/glibc/2.41/20250627111239/bin:/hab/bin[0m
+mkdir: created directory '/hab/cache/src'
+   [1;36mzabbix-agent: [1;37mDownloading 'https://cdn.zabbix.com/zabbix/sources/stable/7.4/zabbix-7.4.7.tar.gz' to 'zabbix-7.4.7.tar.gz'[0m
+--2026-04-07 23:37:58--  https://cdn.zabbix.com/zabbix/sources/stable/7.4/zabbix-7.4.7.tar.gz
+Resolving cdn.zabbix.com (cdn.zabbix.com)... 104.26.7.148, 104.26.6.148, 172.67.69.4, ...
+Connecting to cdn.zabbix.com (cdn.zabbix.com)|104.26.7.148|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: 43368647 (41M) [application/octet-stream]
+Saving to: 'zabbix-7.4.7.tar.gz'
+
+zabbix-7.4.7.tar.gz   0%[                    ]       0  --.-KB/s               zabbix-7.4.7.tar.gz  14%[=>                  ]   5.79M  28.5MB/s               zabbix-7.4.7.tar.gz  42%[=======>            ]  17.63M  43.5MB/s               zabbix-7.4.7.tar.gz  66%[============>       ]  27.61M  45.4MB/s               zabbix-7.4.7.tar.gz  99%[==================> ]  40.99M  50.7MB/s               zabbix-7.4.7.tar.gz 100%[===================>]  41.36M  50.9MB/s    in 0.8s    
+
+2026-04-07 23:37:59 (50.9 MB/s) - 'zabbix-7.4.7.tar.gz' saved [43368647/43368647]
+
+   [1;36mzabbix-agent: [1;37mDownloaded 'zabbix-7.4.7.tar.gz'[0m
+   [1;36mzabbix-agent: [1;37mVerifying zabbix-7.4.7.tar.gz[0m
+   [1;36mzabbix-agent: [1;33mWARN: [1;37mChecksum invalid for zabbix-7.4.7.tar.gz:[0m
+   [1;36mzabbix-agent: [1;33mWARN: [1;37m   Expected: a9b452b6c574d22829ce20693a1aa9cab88bf0f585b7aa2a6a3ad4cb14dd3b1c[0m
+   [1;36mzabbix-agent: [1;33mWARN: [1;37m   Computed: 16c39942feb283d7aea17e8271fcb4ffdbac0699156158dcb37219674f799bd8[0m
+   [1;36mzabbix-agent: [1;37mBuild time: 0m18s[0m
+   [1;36mzabbix-agent: [1;31mExiting on error[0m
+
+Script done on 2026-04-07 23:37:59+00:00 [COMMAND_EXIT_CODE="1"]

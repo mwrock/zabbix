@@ -1,0 +1,8 @@
+#!/bin/bash
+# run hook: starts zabbix_agentd in the foreground under the Habitat supervisor.
+
+exec 2>&1
+
+exec "{{pkg.path}}/sbin/zabbix_agentd" \
+  --config "{{pkg.svc_config_path}}/zabbix_agentd.conf" \
+  --foreground

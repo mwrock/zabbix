@@ -1,0 +1,6 @@
+#!/bin/bash
+# init hook: runs once when the service is loaded or reconfigured.
+# Creates runtime directories required by zabbix_agentd.
+
+mkdir -p "{{pkg.svc_var_path}}"
+mkdir -p "{{pkg.svc_config_path}}/zabbix_agentd.d"
