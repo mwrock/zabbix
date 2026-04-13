@@ -13,12 +13,15 @@ $serviceName = "Zabbix Agent"
 
 # Ensure Habitat service directories exist
 New-Item -ItemType Directory -Force -Path "{{pkg.svc_var_path}}" | Out-Null
-New-Item -ItemType Directory -Force -Path "{{pkg.svc_log_path}}" | Out-Null
+New-Item -ItemType Directory -Force -Path "{{pkg.svc_data_path}}\logs" | Out-Null
 New-Item -ItemType Directory -Force -Path "{{pkg.svc_config_path}}\zabbix_agentd.d" | Out-Null
 
 Write-Host "Installing Zabbix Agent MSI..."
 $result = Start-Process -FilePath "msiexec.exe" `
-    -ArgumentList "/i", "`"$msiPath`"", "/qn", "/l*v", "`"$logPath`"" `
+    -ArgumentList "/i", "`"$msiPath`"", "/qn", "/l*v", "`"$logPath`"",
+                  "SERVER=`"{{cfg.server}}`"",
+                  "SERVERACTIVE=`"{{cfg.server_active}}`"",
+                  "LISTENPORT={{cfg.listen_port}}" `
     -Wait -PassThru -NoNewWindow
 
 if ($result.ExitCode -ne 0 -and $result.ExitCode -ne 1638) {
@@ -37,4 +40,5 @@ sc.exe config $serviceName binPath= $binPath | Out-Null
 # independently of the Habitat supervisor
 sc.exe config $serviceName start= demand | Out-Null
 
+Stop-Service -Name $serviceName
 Write-Host "Zabbix Agent installed and configured successfully."
