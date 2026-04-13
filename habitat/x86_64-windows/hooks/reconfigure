@@ -1,9 +1,0 @@
-# reconfigure hook: called by the Habitat supervisor when configuration changes.
-# Restarts the Windows service so it picks up the updated config file.
-
-$serviceName = "Zabbix Agent"
-
-Write-Host "Configuration changed. Restarting $serviceName..."
-Restart-Service -Name $serviceName -Force
-
-Write-Host "$serviceName restarted successfully."

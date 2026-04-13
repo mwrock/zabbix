@@ -1,11 +1,31 @@
+$logFile = "{{pkg.svc_data_path}}/logs/zabbix_agentd.log"
+
+# Truncate the log file before each start so the tail job only emits lines
+# from the current service run and the file does not grow unbounded.
+if (Test-Path $logFile) {
+    Clear-Content -Path $logFile
+}
+
 Start-Service "Zabbix Agent"
 Write-Host "{{pkg.name}} is running"
 
+# Tail the agent log file in a background job and forward lines to stdout
+# so the Habitat supervisor captures them.
+$logJob = Start-Job -ScriptBlock {
+    param($path)
+    while (-not (Test-Path $path)) { Start-Sleep -Milliseconds 500 }
+    Get-Content -Path $path -Wait
+} -ArgumentList $logFile
+
 try {
     while ((Get-Service "Zabbix Agent").Status -eq "Running") {
+        Receive-Job $logJob | ForEach-Object { Write-Host $_ }
         Start-Sleep -Seconds 1
     }
 } finally {
+    Stop-Job $logJob
+    Remove-Job $logJob
+
     $currentStatus = (Get-Service "Zabbix Agent").Status
     if ($currentStatus -eq "Running") {
         Write-Host "{{pkg.name}} stopping..."

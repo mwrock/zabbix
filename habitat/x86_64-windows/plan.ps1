@@ -1,12 +1,12 @@
 $pkg_name = "zabbix-agent"
 $pkg_origin = "your_origin"
-$pkg_version = "7.4.8"
+$pkg_version = "7.4.7"
 $pkg_description = "Zabbix monitoring agent for Windows"
 $pkg_upstream_url = "https://www.zabbix.com"
 $pkg_license = @("GPL-2.0-only")
 $pkg_maintainer = "Your Name <your@email.com>"
 $pkg_source = "https://cdn.zabbix.com/zabbix/binaries/stable/7.4/$pkg_version/zabbix_agent-$pkg_version-windows-amd64-openssl.msi"
-$pkg_shasum = "5446724c3d867c9f2a72cb46d28d4f28488696df5b851e44a06b3c4bc47f65c5"
+$pkg_shasum = "c0fb92ab9d004822e78d25769dbdede06f2de5abd5809dd1e2fc6125fb1f82e1"
 $pkg_filename = "zabbix_agent-$pkg_version-windows-amd64-openssl.msi"
 
 $pkg_build_deps = @()
